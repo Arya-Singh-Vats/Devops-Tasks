@@ -1,0 +1,11 @@
+root@LAPTOP-KO766FIG:~# cd ~
+touch index.html
+root@LAPTOP-KO766FIG:~# echo "<h1>Hello DevOps</h1>" > index.html
+root@LAPTOP-KO766FIG:~# ls -l index.html
+-rwxr-xr-x 1 www-data www-data 22 Apr 24 08:16 index.html
+root@LAPTOP-KO766FIG:~# chmod 777 index.html
+root@LAPTOP-KO766FIG:~# sudo chown www-data:www-data index.html
+root@LAPTOP-KO766FIG:~# chmod 755 index.html
+root@LAPTOP-KO766FIG:~# ls -l index.html
+-rwxr-xr-x 1 www-data www-data 22 Apr 24 08:16 index.html
+root@LAPTOP-KO766FIG:~#
